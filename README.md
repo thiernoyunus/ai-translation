@@ -1,40 +1,31 @@
-<p align="center">
-  <img src=".github/assets/logo.png" width="112" alt="AI Translation logo" />
-</p>
+<p align="center"><img src="docs/images/icon.png" width="112" alt="AI Translation app icon"></p>
 
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://shieldcn.dev/header/gradient.svg?title=AI+Translation&subtitle=Translate+text+into+French%2C+Arabic+or+Spanish&logo=googletranslate&mode=dark" />
-    <img alt="AI Translation" src="https://shieldcn.dev/header/gradient.svg?title=AI+Translation&subtitle=Translate+text+into+French%2C+Arabic+or+Spanish&logo=googletranslate&mode=light" />
-  </picture>
-</p>
+<h1 align="center">AI Translation</h1>
 
-<p align="center">
-  <img alt="Vite" src="https://shieldcn.dev/badge/Built_with-Vite-646cff.svg?variant=secondary&logo=vite" />
-  <img alt="OpenAI" src="https://shieldcn.dev/badge/Powered_by-OpenAI-412991.svg?variant=secondary" />
-  <a href="https://github.com/thiernoyunus/ai-translation"><img alt="Last commit" src="https://shieldcn.dev/github/last-commit/thiernoyunus/ai-translation.svg?variant=secondary" /></a>
-  <a href="https://github.com/thiernoyunus/ai-translation"><img alt="Stars" src="https://shieldcn.dev/github/stars/thiernoyunus/ai-translation.svg?variant=secondary" /></a>
-</p>
+<p align="center"><strong>Type a sentence, get it back in French, Arabic or Spanish.</strong></p>
 
-A small web app where you type some text, pick French, Arabic or Spanish, and get the translation back from an OpenAI model.
+<p align="center">Runs in your browser · needs your own AI key</p>
 
-Built with [Vite](https://vitejs.dev/) and the `openai` JavaScript library. Built as part of a [Scrimba](https://scrimba.com) course project.
+<p align="center"><img src="docs/images/app.jpg" width="380" alt="The PollyGlot translator with a sentence typed in and Arabic chosen"></p>
 
-## Getting Started
+## Translate in two taps
 
-Install the dependencies and run the project:
+Type or paste your text, pick French, Arabic or Spanish, and press **Translate**. The answer appears in plain text. Press **Start over** to translate something new.
+
+## Say who you're talking to
+
+Add "to a female" or "to a male" after your sentence and the translation uses the right form. Without it, you get the male form.
+
+## Get started
+
+You need an account with an AI provider (an OpenAI key works). Make a file called `.env` next to `index.html` with three lines:
 
 ```
-npm install
-npm start
+AI_URL=https://api.openai.com/v1
+AI_MODEL=<a model name from your provider>
+AI_KEY=<your secret key>
 ```
 
-Head over to https://vitejs.dev/ to learn more about configuring vite.
+Then run `npm install` and `npm start`, and open the address it prints. Keep your key private: it is used in the browser, so only run this on your own computer.
 
-## About Scrimba
-
-Scrimba is a coding school built to cost about as much as a gym membership. 💜 Happy coding!
-
-- [Our courses](https://scrimba.com/courses)
-- [The Frontend Career Path](https://scrimba.com/fullstack-path-c0fullstack)
-- [Become a Scrimba Pro member](https://scrimba.com/pricing)
+Built as a [Scrimba](https://scrimba.com) course project. Scrimba is a coding school: [see their courses](https://scrimba.com/courses).
